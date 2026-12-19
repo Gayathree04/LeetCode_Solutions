@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0509-fibonacci-number) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -118,5 +120,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Gayathree04/LeetCode_Solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
